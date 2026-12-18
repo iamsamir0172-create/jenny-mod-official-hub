@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="jenny_mod_official_hub"
+version="1.0.0"
+displayName="Jenny Mod Official Hub"
+authors="Official Hub Team"
+description='''
+The official hub for the Jenny Mod (Fapcraft).
+Clean files, all characters, and Forge 1.18 - 1.21.11 support.
+'''
+
+[[dependencies.jenny_mod_official_hub]]
+    modId="forge"
+    mandatory=true
+    versionRange="[52,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.jenny_mod_official_hub]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
