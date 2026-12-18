@@ -12,7 +12,7 @@
 
 ---
 
-![Jenny Mod Official Hub Banner](https://i.imgur.com/ТВОЯ_ССЫЛКА_НА_КАРТИНКУ.png)
+![Jenny Mod Official Hub Banner](https://i.postimg.cc/P5p8MWX9/a-close-up-3d-render-in-the-st-2026-12-18T14-53-35-(1).png)
 
 <p align="center">
   <a href="../../releases/latest">
