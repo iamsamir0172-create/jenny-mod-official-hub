@@ -1,0 +1,15 @@
+# General Settings
+[general]
+enable_ai = true
+spawn_rate = 10
+max_npcs = 6
+debug_mode = false
+
+[ai]
+pathfinding_range = 32
+memory_system = true
+gift_reactions = true
+
+[rendering]
+enable_shaders = true
+texture_quality = "high"
