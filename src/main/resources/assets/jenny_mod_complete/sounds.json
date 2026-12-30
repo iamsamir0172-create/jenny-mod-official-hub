@@ -1,0 +1,13 @@
+{
+  "entity.jenny.ambient": {
+    "sounds": [
+      "jenny_mod_complete:entity/jenny/ambient1",
+      "jenny_mod_complete:entity/jenny/ambient2"
+    ]
+  },
+  "entity.jenny.hurt": {
+    "sounds": [
+      "jenny_mod_complete:entity/jenny/hurt1"
+    ]
+  }
+}
