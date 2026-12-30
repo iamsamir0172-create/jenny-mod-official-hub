@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "jenny_mod_complete:gift_box",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}
